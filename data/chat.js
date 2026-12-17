@@ -24,8 +24,8 @@ const CHAT_CONFIG = {
   // Chips offered at the start and after every unanswered question.
   suggestions: [
     "What do you do now?",
-    "How did you build an analytics function?",
-    "Tell me about Tippani",
+    "Tell me about your lead scoring work",
+    "What are your projects?",
     "How many years of experience?",
     "How do I contact you?"
   ],
@@ -101,7 +101,7 @@ const CHAT_CONFIG = {
     ["gen ai", "ai"],
     ["natural language processing", "nlp"],
     ["business intelligence", "bi"],
-    ["supply chain management", "supply chain"],
+    ["lead scoring", "lead"],
     ["curriculum vitae", "resume"]
   ],
 

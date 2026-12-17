@@ -15,6 +15,10 @@ const OVERVIEW_DATA = {
     { label: "Role Base",        value: "Hyderabad, India" }
   ],
 
+  // Rated skill bars (max 12), used by the Dokra / Pattachitra résumé templates.
+  // Each: { name: "Python", level: "Expert" | "Advanced" | "Proficient" | "Working" }
+  skillBars: [],
+
   competencies: [
     {
       title: "ML & Statistics",
@@ -46,5 +50,12 @@ const OVERVIEW_DATA = {
       icon: "database",
       description: "`MySQL` optimization via indexing and query restructuring — *50%+* faster. Scalable ingestion/transformation pipelines for high-volume datasets."
     }
-  ]
+  ],
+
+  // Languages — shown on the Overview tab and in the résumé. `level` is free text.
+  // Example: { name: "English", level: "Professional" }
+  languages: [],
+
+  // Interests — plain strings, shown at the end of the Overview tab.
+  interests: []
 };
