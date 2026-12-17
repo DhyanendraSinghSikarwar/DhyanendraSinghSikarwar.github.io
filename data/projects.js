@@ -2,6 +2,18 @@
 // Each entry: id, title, period (optional), tags (tech stack pills), summary, highlights (bullets), link (optional)
 const PROJECTS_DATA = [
   {
+    id: "lead-intelligence",
+    title: "Lead Intelligence Platform (in progress)",
+    icon: "brain-circuit",
+    tags: ["PySpark", "MLflow", "FastAPI", "Docker", "GitHub Actions", "AWS", "RAG"],
+    summary: "End-to-end ^lead scoring platform^ with a ^RAG assistant^, currently in progress.",
+    highlights: [
+      "`PySpark` feature pipelines, `MLflow` tracking, `FastAPI` + `Docker` serving",
+      "`GitHub Actions` CI/CD, `AWS` (S3, ECS, EMR) and `Evidently` drift monitoring"
+    ],
+    link: ""
+  },
+  {
     id: "real-estate-intel",
     title: "ML-Powered Real Estate Intelligence Tool",
     icon: "home",

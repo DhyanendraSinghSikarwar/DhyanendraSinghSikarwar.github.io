@@ -2,7 +2,7 @@
 const TRAJECTORY_DATA = [
   {
     id: "isb",
-    role: "Data Scientist",   // ← Update this title if your ISB role has a different name
+    role: "Data Scientist (Manager)",
     company: "Indian School of Business",
     location: "Hyderabad, India",
     flag: "🇮🇳",
@@ -11,28 +11,30 @@ const TRAJECTORY_DATA = [
     colors: { light: "#003B71", dark: "#4A90D9" },
     logo: "assets/isb.jpg",
     link: "https://www.isb.edu/",
-    description: "Joined ISB's analytics function, contributing to ^data-driven decision-making^ and institutional analytics. Working alongside one of India's top business school communities.",
-    highlights: []
+    description: "Managing ML-driven ^lead scoring^ across *3 academic programmes* at the Indian School of Business.",
+    highlights: [
+      "Built and deployed lead scoring models for 3 academic programmes; conversion on the top 900 scored leads rose from *3% to ~33%* (^11x^)",
+      "Owned end-to-end ML pipelines (feature engineering, training, evaluation, deployment) scoring *~10K leads*",
+      "Enabled the admissions team to prioritise high-propensity leads, versus the earlier approach of targeting *~1 lakh leads* across 3 outreach rounds"
+    ]
   },
   {
     id: "codenote",
-    role: "Data Analyst",
+    role: "Data Scientist",
     company: "CodeNote It Sol Pvt Ltd",
     location: "Indore, India",
     flag: "🇮🇳",
-    period: "Jan 2023 - Aug 2025",
+    period: "Jan 2023 - Sep 2025",
     type: "work",
     colors: { light: "#7C3AED", dark: "#A78BFA" },
     logo: "assets/codenote.jpg",
     link: "",
-    description: "Worked on European financial market data to determine ^Kreditz scores^ for loan eligibility across Sweden, Finland, Norway, and UK. Focused on code optimization, ML model development, and scalable API design.",
+    description: "Built ^Kreditz^ credit-eligibility scoring on European financial data, with a focus on code optimization, ML model development, and scalable API design.",
     highlights: [
-      "Optimized complex `MySQL` queries using indexing and restructuring, improving execution time by *50%+*",
-      "Reduced Python script processing time by *50%* by streamlining corporate categorization code",
-      "Built scalable data pipelines for ingestion, transformation, and analysis of ^high-volume datasets^",
-      "Developed and deployed ML models using `Scikit-learn` for predictive analytics",
-      "Migrated legacy logic to `Django`-based APIs, leveraging ^multiprocessing^ for *70% faster* execution",
-      "Deployed models using `Pickle` for seamless model serialization and production deployment"
+      "Built credit-eligibility (`Kreditz`) scoring on European financial data; optimised code to cut processing time by *50%+*",
+      "Migrated legacy logic to `Django` APIs with ^multiprocessing^, delivering *70% faster* execution",
+      "Optimised complex `MySQL` queries via indexing and restructuring (*50%+* faster) and cut a Python categorisation script runtime by *50%*",
+      "Developed `Scikit-learn` predictive models and scalable ingestion/transformation pipelines for high-volume datasets; served models via serialised artefacts behind APIs"
     ]
   },
   {
@@ -46,11 +48,11 @@ const TRAJECTORY_DATA = [
     colors: { light: "#0284C7", dark: "#38BDF8" },
     logo: "assets/netlink.jpg",
     link: "",
-    description: "Supported business intelligence operations through dashboard reporting, data quality management, and database access administration.",
+    description: "Business intelligence support: dashboard analysis, client data quality and secure reporting access.",
     highlights: [
-      "Created and analyzed dashboard usage reports; detected trends using `Excel` analytics",
-      "Interfaced with clients to ensure ^data integrity^ and resolve discrepancies",
-      "Administered access rights and roles via `MySQL` for secure dashboard operations"
+      "Analysed dashboard usage and surfaced trends in `Excel`",
+      "Resolved client ^data discrepancies^",
+      "Managed `MySQL` access roles for secure reporting"
     ]
   },
   {
@@ -64,7 +66,7 @@ const TRAJECTORY_DATA = [
     colors: { light: "#B91C1C", dark: "#F87171" },
     logo: "assets/manit.jpg",
     link: "https://www.manit.ac.in/",
-    description: "Master of Technology in ^Industrial Design^ from one of India's premier National Institutes of Technology. Qualified `GATE 2017` with *AIR 3423* (score 65.29/100) for admission.",
+    description: "Master of Technology in ^Industrial Design^ from one of India's premier National Institutes of Technology. Qualified `GATE 2017` with *AIR 3423*.",
     score: "GATE AIR 3423"
   },
   {
