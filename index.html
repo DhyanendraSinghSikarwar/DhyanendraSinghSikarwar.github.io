@@ -1006,6 +1006,7 @@ ${blocks.join('\n')}
     // Total professional experience = summed duration of 'work' roles (Present -> today).
     // Shown in months up to 24, then in whole years.
     function computeExperience() {
+      if (typeof OVERVIEW_DATA !== 'undefined' && OVERVIEW_DATA.experienceOverride) return OVERVIEW_DATA.experienceOverride;
       let months = 0;
       TRAJECTORY_DATA.forEach(e => {
         if (e.type !== 'work') return;

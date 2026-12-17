@@ -1,5 +1,8 @@
 // Overview Bio, Quick Facts and Competencies
 const OVERVIEW_DATA = {
+  // Overrides the auto-computed experience (shown in Quick Facts and the résumé header). Remove to auto-compute.
+  experienceOverride: "5 Years",
+
   bio: "Data Scientist with *5 years* of experience building and deploying production ML for ^lead scoring^, ^credit risk^ and predictive analytics. Currently managing ML-driven lead scoring across *3 programmes* at the ^Indian School of Business^; previously shipped `Django`-served models and optimised data pipelines for *50-70% faster* runtimes. Strong in `Python`, `SQL` and `AWS`, with end-to-end ownership from feature engineering to deployment and monitoring.",
 
   // Quick Facts sidepanel. NOTE: "Current Position" and "Experience" are computed automatically
