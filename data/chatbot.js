@@ -29,7 +29,7 @@ const CHATBOT_QA = [
   },
   {
     keywords: ["education", "degree", "college", "university", "study", "studied", "gate", "manit", "lpu"],
-    answer: "I hold an ^M.Tech in Industrial Design^ from MANIT Bhopal (qualified GATE 2017, AIR 3423) and a ^B.Tech in Mechanical Engineering^ from Lovely Professional University."
+    answer: "I hold an ^M.Tech^ from MANIT Bhopal (2018-2020) (qualified GATE 2017, AIR 3423) and a ^B.Tech in Mechanical Engineering^ from Lovely Professional University (2011-2015)."
   },
   {
     keywords: ["contact", "reach", "email", "phone", "hire", "linkedin", "connect", "available", "opportunit"],
@@ -45,7 +45,7 @@ const CHATBOT_QA = [
   },
   {
     keywords: ["netlink"],
-    answer: "At Netlink Soft, I worked as an Associate Data Analyst — building dashboard usage reports, ensuring data integrity for clients, and administering secure MySQL access."
+    answer: "At Netlink Soft, I worked as an Associate Data Analyst — analysing dashboard usage, resolving client data discrepancies, and managing MySQL access roles for secure reporting."
   },
   {
     keywords: ["resume", "cv", "download"],
